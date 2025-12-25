@@ -1,0 +1,6 @@
+*.sln
+.editorconfig
+.gitignore
+bin/
+obj/
+Releases/
