@@ -5,7 +5,7 @@ using Rhythm;
 using TMPro;
 using UnityEngine;
 
-namespace LogLates
+namespace CriticalComboDisplay
 {
     [BepInPlugin(PLUGIN_GUID, PLUGIN_NAME, PLUGIN_VERSION)]
     [BepInProcess("UNBEATABLE.exe")]
