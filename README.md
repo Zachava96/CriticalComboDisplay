@@ -2,6 +2,8 @@
 
 This mod for UNBEATABLE allows the "FULL COMBO" text to display "CRITICAL COMBO" if you are playing a song in critical mode and you have not gotten below a "CRITICAL" judgement.
 
+Please note that this mod is unofficial and not endorsed by D-CELL GAMES in any way.
+
 ![Image showing "CRITICAL COMBO"](CriticalComboDisplay.jpg)
 
 ## Compatible game versions
